@@ -24,4 +24,4 @@ The purpose of this project is to showcase mastery of **TypeScript, algorithms, 
 ## Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/data-structures-ts.git
+git clone https://github.com/nader-grt/DataStructureUsingTypescript.git
